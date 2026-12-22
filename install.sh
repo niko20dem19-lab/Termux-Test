@@ -1,4 +1,9 @@
 #!/data/data/com.termux/files/usr/bin/bash
+termux-setup-storage
+cd storage
+cd downloads
+mkdir Termux
+cd Termux
 
 echo "///\\\ INSTALL SETUP ///\\\"
 
